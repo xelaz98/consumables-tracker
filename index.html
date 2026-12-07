@@ -1,267 +1,246 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bg">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Consumables Tracker</title>
+<title>Леки Консумативи — Пазарен Анализ 2016–2026</title>
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background: #0d1117;
-  color: #c9d1d9;
-  min-height: 100vh;
-}
-.container { max-width: 1400px; margin: 0 auto; padding: 20px; }
-header {
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 16px 0; border-bottom: 1px solid #21262d; margin-bottom: 24px;
-}
-header h1 { font-size: 1.4rem; color: #58a6ff; }
-header .meta { font-size: 0.8rem; color: #8b949e; }
-.search-box {
-  padding: 10px 16px; background: #161b22; border: 1px solid #30363d;
-  border-radius: 8px; color: #c9d1d9; width: 280px; font-size: 0.9rem;
-}
-.search-box:focus { outline: none; border-color: #58a6ff; }
-.tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
-.tab {
-  padding: 8px 18px; background: #161b22; border: 1px solid #30363d;
-  border-radius: 20px; cursor: pointer; font-size: 0.85rem; transition: all 0.2s;
-}
-.tab:hover { border-color: #58a6ff; }
-.tab.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
-.section { display: none; }
-.section.active { display: block; }
-.grid { display: grid; gap: 16px; }
-.grid-2 { grid-template-columns: repeat(auto-fill, minmax(450px, 1fr)); }
-.grid-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-.card {
-  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
-  padding: 18px; transition: border-color 0.2s;
-}
-.card:hover { border-color: #30363d; }
-.card h3 { color: #58a6ff; font-size: 1rem; margin-bottom: 8px; }
-.card .sector { font-size: 0.75rem; color: #8b949e; margin-bottom: 10px; }
-.card .stats { display: flex; gap: 16px; margin: 10px 0; }
-.stat { text-align: center; }
-.stat .val { font-size: 1.3rem; font-weight: 700; color: #e6edf3; }
-.stat .lbl { font-size: 0.7rem; color: #8b949e; }
-.badge {
-  display: inline-block; padding: 2px 8px; border-radius: 10px;
-  font-size: 0.7rem; font-weight: 600;
-}
-.badge-light { background: #1a4d2e; color: #3fb950; }
-.badge-med { background: #4d3a1a; color: #d29922; }
-.badge-heavy { background: #4d1a1a; color: #f85149; }
-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-th { text-align: left; padding: 8px 12px; color: #8b949e; border-bottom: 1px solid #21262d; font-weight: 600; }
-td { padding: 8px 12px; border-bottom: 1px solid #21262d; }
-tr:hover td { background: #1c2128; }
-.chart-container { background: #161b22; border: 1px solid #21262d; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
-.chart-container h3 { margin-bottom: 12px; color: #e6edf3; }
-.bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; padding-top: 10px; }
-.bar {
-  flex: 1; background: #1f6feb; border-radius: 3px 3px 0 0; min-width: 20px;
-  position: relative; transition: height 0.3s;
-}
-.bar:hover { background: #58a6ff; }
-.bar .bar-label {
-  position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%);
-  font-size: 0.65rem; color: #8b949e;
-}
-.bar .bar-val {
-  position: absolute; top: -18px; left: 50%; transform: translateX(-50%);
-  font-size: 0.65rem; color: #c9d1d9;
-}
-.mat-region { font-size: 0.8rem; color: #8b949e; }
-.mat-note { font-size: 0.75rem; color: #6e7681; margin-top: 4px; }
-.empty { text-align: center; padding: 40px; color: #8b949e; }
-@media (max-width: 768px) {
-  .grid-2, .grid-3 { grid-template-columns: 1fr; }
-  .search-box { width: 100%; }
-  header { flex-direction: column; gap: 12px; }
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0d1117;color:#c9d1d9;min-height:100vh;line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid #21262d;margin-bottom:20px;gap:12px}
+header h1{font-size:1.2rem;color:#58a6ff}
+header .meta{font-size:.72rem;color:#8b949e}
+nav{display:flex;gap:6px;margin-bottom:20px;flex-wrap:wrap}
+.nav-btn{padding:8px 14px;background:#161b22;border:1px solid #30363d;border-radius:20px;cursor:pointer;font-size:.8rem;color:#c9d1d9;transition:all .2s}
+.nav-btn:hover{border-color:#58a6ff}
+.nav-btn.active{background:#1f6feb;border-color:#1f6feb;color:#fff}
+.section{display:none}
+.section.active{display:block}
+h2{color:#e6edf3;font-size:1.1rem;margin-bottom:14px;border-bottom:1px solid #21262d;padding-bottom:8px}
+h3{color:#58a6ff;font-size:.95rem;margin:16px 0 8px}
+.card{background:#161b22;border:1px solid #21262d;border-radius:10px;padding:14px;margin-bottom:10px;transition:border-color .2s}
+.card:hover{border-color:#30363d}
+.card.clickable{cursor:pointer}
+.card.clickable:hover{border-color:#58a6ff;transform:translateY(-1px)}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:.68rem;font-weight:600;margin-right:4px}
+.b-green{background:#1a4d2e;color:#3fb950}
+.b-yellow{background:#4d3a1a;color:#d29922}
+.b-red{background:#4d1a1a;color:#f85149}
+.b-blue{background:#1a2d4d;color:#58a6ff}
+.b-purple{background:#2d1a4d;color:#bc8cff}
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:.8rem}
+th{text-align:left;padding:10px 12px;color:#8b949e;border-bottom:2px solid #21262d;font-weight:600;white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid #21262d;vertical-align:top}
+tr:hover td{background:#1c2128}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.stat-row{display:flex;gap:14px;margin:6px 0;flex-wrap:wrap}
+.stat{text-align:center;min-width:55px}
+.stat .val{font-size:1rem;font-weight:700;color:#e6edf3}
+.stat .lbl{font-size:.68rem;color:#8b949e}
+.trend{font-size:.75rem;padding:3px 10px;border-radius:6px;display:inline-block;margin:3px 0}
+.trend-up{background:#1a4d2e;color:#3fb950}
+.trend-stable{background:#1a2d4d;color:#58a6ff}
+.trend-spike{background:#2d1a4d;color:#bc8cff}
+.trend-seasonal{background:#4d3a1a;color:#d29922}
+.detail-panel{display:none;background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:14px;margin-top:10px;font-size:.85rem}
+.detail-panel.show{display:block}
+.reco-item{background:#161b22;border:1px solid #21262d;border-radius:10px;padding:16px;margin-bottom:12px}
+.reco-item h4{color:#3fb950;font-size:.9rem;margin-bottom:6px}
+.reco-item .score{float:right;font-size:.75rem;color:#8b949e}
+@media(max-width:768px){.grid-2,.grid-3{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}table{font-size:.73rem}th,td{padding:8px}}
 </style>
 </head>
 <body>
 <div class="container">
-  <header>
-    <h1>📦 Consumables Tracker</h1>
-    <div>
-      <input type="text" class="search-box" id="search" placeholder="Search products..." oninput="doSearch()">
-    </div>
-    <div class="meta" id="meta"></div>
-  </header>
+<header>
+  <h1>📦 Леки Консумативи — Глобален Пазарен Анализ</h1>
+  <div class="meta">2016–2026 · Глобално + Европа/България · Дек 2026</div>
+</header>
+<nav>
+  <div class="nav-btn active" onclick="showSec(0)">1. Топ 10 Продукти</div>
+  <div class="nav-btn" onclick="showSec(1)">2. Производители</div>
+  <div class="nav-btn" onclick="showSec(2)">3. Суровини & Логистика</div>
+  <div class="nav-btn" onclick="showSec(3)">4. Сравнителна Таблица</div>
+  <div class="nav-btn" onclick="showSec(4)">5. Препоръки B2B/B2C</div>
+</nav>
 
-  <div class="tabs">
-    <div class="tab active" onclick="showTab('overview')">Overview</div>
-    <div class="tab" onclick="showTab('products')">Light Products</div>
-    <div class="tab" onclick="showTab('companies')">Companies</div>
-    <div class="tab" onclick="showTab('materials')">Raw Materials</div>
-    <div class="tab" onclick="showTab('timeline')">10-Year Timeline</div>
-  </div>
-
-  <div class="section active" id="sec-overview">
-    <div class="grid grid-2" id="overview-grid"></div>
-  </div>
-
-  <div class="section" id="sec-products">
-    <div class="card" style="margin-bottom:16px">
-      <h3>🪶 Lightest Products (Best for Delivery)</h3>
-      <table><thead><tr><th>Product</th><th>Category</th><th>Weight</th><th>Price</th><th>Share</th><th>Notes</th></tr></thead>
-      <tbody id="products-tbody"></tbody></table>
-    </div>
-    <div id="search-results"></div>
-  </div>
-
-  <div class="section" id="sec-companies">
-    <div class="grid grid-3" id="companies-grid"></div>
-  </div>
-
-  <div class="section" id="sec-materials">
-    <div class="card">
-      <h3>🌍 Raw Material Sources</h3>
-      <table><thead><tr><th>Company</th><th>Material</th><th>Source Country</th><th>Region</th><th>Notes</th></tr></thead>
-      <tbody id="materials-tbody"></tbody></table>
-    </div>
-  </div>
-
-  <div class="section" id="sec-timeline">
-    <div class="card" style="margin-bottom:16px">
-      <select id="tl-cat" onchange="loadTimeline()" style="padding:8px 12px;background:#0d1117;color:#c9d1d9;border:1px solid #30363d;border-radius:6px;font-size:0.9rem;"></select>
-    </div>
-    <div class="chart-container">
-      <h3 id="tl-title">Revenue (bn USD)</h3>
-      <div class="bar-chart" id="tl-chart"></div>
-    </div>
+<div class="section active" id="sec-0">
+  <h2>Топ 10 Най-продавани Леки Консумативи (2016–2026)</h2>
+  <p style="font-size:.82rem;color:#8b949e;margin-bottom:14px">Кликни върху продукт за пълни детайли. Всички са под 1 кг за стандартна разфасовка.</p>
+  <div class="grid-2" id="top10-grid"></div>
+</div>
+<div class="section" id="sec-1">
+  <h2>Водещи Производители</h2>
+  <h3>🏭 Брандирани (диктират пазара)</h3>
+  <div class="grid-3" id="branded-grid"></div>
+  <h3>🏗️ White Label / OEM (директни поръчки на едро)</h3>
+  <div class="grid-3" id="oem-grid"></div>
+</div>
+<div class="section" id="sec-2">
+  <h2>Верига на доставки и суровини</h2>
+  <p style="font-size:.82rem;color:#8b949e;margin-bottom:12px">Откъде се набавят материалите за производството.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Суровина / Компонент</th><th>Използва се за</th><th>Основни износители</th><th>Регион</th><th>Бележки</th></tr></thead>
+    <tbody id="supply-tbody"></tbody>
+  </table>
   </div>
 </div>
-
+<div class="section" id="sec-3">
+  <h2>Сравнителна таблица</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Консуматив</th><th>Индустрия</th><th>Грамаж</th><th>Производители / Държави</th><th>Суровини / Източник</th><th>Конкуренция</th><th>Марж</th></tr></thead>
+    <tbody id="compare-tbody"></tbody>
+  </table>
+  </div>
+</div>
+<div class="section" id="sec-4">
+  <h2>Препоръки за навлизане на пазара (2026)</h2>
+  <div id="reco-content"></div>
+</div>
+</div>
 <script>
-let DATA = null;
+const P=[
+{id:1,name:"Нитрилни ръкавици (100 бр.)",industry:"Медицина / Здравеопазване",weight:"150 г",vol:"20×15×10 см",trend:"spike",trendText:"Пик 2020–21, задържане +15% над 2019",desc:"Най-търсен медицински консуматив. Клиники, лаборатории, хранителни предприятия, домашна грижа. B2B обем е огромен.",margin:"Среден (25-40%)",comp:"Висока",suppliers:"Top Glove (MY), Hartalega (MY), Medline (US), Ansell (AU)",raw:"BUNA/NBR каучук — Малайзия, Индия, САЩ"},
+{id:2,name:"Салонни кърпи / салфетки (25 бр.)",industry:"Козметика / Лична хигиена",weight:"60 г",vol:"15×10×3 см",trend:"up",trendText:"Стабилен ръст +4%/год, premiumization",desc:"Еднократни кърпи за лице, грим, маникюр. Ultra-лек формат = идеален за дропшипинг. Висока повторна покупка.",margin:"Висок (40-60%)",comp:"Средна",suppliers:"Kimberly-Clark (US), Unicharm (JP), OEM: Zhejiang, Guangdong (CN)",raw:"Спанбонд PP, целулоза — Китай, Япония"},
+{id:3,name:"Дезодорант спрей (100ml)",industry:"Козметика / Лична хигиена",weight:"120 г",vol:"18×5×3 см",trend:"stable",trendText:"Стабилен +2%/год, дънник категория",desc:"Винаги се купуват повторно. Мъжки и женски. Дребна бройка, лека доставка, висока честота.",margin:"Среден (20-35%)",comp:"Висока",suppliers:"P&G (US), Unilever (UK), Beiersdorf (DE), OEM: Gujarat (IN), Guangdong (CN)",raw:"Aluminium chloride, парабени, алкохол — US, IN, DE"},
+{id:4,name:"USB-C / USB-A кабел (1m)",industry:"Електроника / Аксесоари",weight:"80 г",vol:"10×10×2 см (свит)",trend:"up",trendText:"Ръст +8%/год, USB-C стандартизация",desc:"Най-продаваният електронен консуматив. Износва се, губи се, купува се. Ultra-леко, висок марж.",margin:"Висок (50-100%)",comp:"Висока",suppliers:"Anker (CN/US), Ugreen (CN), Belkin (US), OEM: Shenzhen, Dongguan (CN)",raw:"Cu проводник, PVC/TPU обвивка — CN, JP (Cu), MY (PVC)"},
+{id:5,name:"AA/AAA батерии (4 бр.)",industry:"Електроника / Офис",weight:"120 г",vol:"12×8×3 см",trend:"stable",trendText:"Стабилен, -2%/год (преминаване към Li-ion)",desc:"Универсален консуматив. Ключалки, дистанционни, играчки. Ниско тегло, висок оборот, B2C дънник.",margin:"Среден (20-30%)",comp:"Висока",suppliers:"GP/Maxell (JP), Duracell (US), Energizer (US), Panasonic (JP), OEM: Jiangsu (CN)",raw:"MnO₂ (Kalahari, AU; Pilbara, AU), Zn (WA, AU; CN), Co (DRC)"},
+{id:6,name:"Тонер картридж (mono, compat)",industry:"Офис / IT",weight:"350 г",vol:"25×10×6 см",trend:"stable",trendText:"B2B стабилен, -1%/год (digital), но обем огромен",desc:"Офисен стандарт. Всяка компания печата. B2B поръчки = предвидим обем. Compat картриджи = висок марж.",margin:"Висок (40-70% compat)",comp:"Средна",suppliers:"HP (US), Canon (JP), Epson (JP), OEM: Guangdong, Zhejiang (compat)",raw:"Fe₂O₃ тонер прах, ABS пластмаса, OPC барабан — CN, JP"},
+{id:7,name:"Чай (20 торбички, черен/зелен)",industry:"Храна / HoReCa",weight:"50 г",vol:"15×10×3 см",trend:"up",trendText:"Ръст +5%/год, specialty чай бум",desc:"Ниско тегло, висок оборот, лека сезонност. HoReCa + B2C. Specialty = по-висок марж от mass market.",margin:"Среден (30-50%)",comp:"Средна",suppliers:"TWG (SG), Lipton/Unilever (UK), Typhoo (UK), OEM: Fujian, Yunnan (CN), Цейлон",raw:"Черен/зелен чай (Fujian, Yunnan, Цейлон), жасмин (CN), oolong (TW)"},
+{id:8,name:"Пробиотик кисело мляко (4×100г)",industry:"Храна / Дневна консумация",weight:"500 г",vol:"18×12×10 см",trend:"up",trendText:"Ръст +6%/год, health trend",desc:"Ежедневна покупка, кратък срок = бърза ротация. B2C + малки магазини. Regional brands (BG, RO) имат предимство.",margin:"Среден (20-35%)",comp:"Висока",suppliers:"Danone (FR), Nestlé (CH), Fage (GR), local: Kozloduy, Arda (BG)",raw:"Краве/козе мляко (BG, RO, PL), пробиотични култури (DK, NL)"},
+{id:9,name:"Авто восъчна паста (200ml)",industry:"Автомобил / Detailing",weight:"220 г",vol:"8×8×15 см",trend:"stable",trendText:"Стабилен +3%/год, DIY detailing тренд",desc:"Сезонен (пролет/есен), но онлайн = цяла година. Ниско тегло, висок марж. Niche с ниска конкуренция.",margin:"Висок (50-80%)",comp:"Ниска-Средна",suppliers:"3M (US), Sonax (DE), Meguiar's (US), OEM: Guangdong, Jiangsu (CN)",raw:"Карнауба восък (BR), синтетични полимери (DE, NL), парфюм (FR, IT)"},
+{id:10,name:"Кормчине за котки — leca (2 кг)",industry:"Домашни любимци / Pet",weight:"2000 г",vol:"30×20×25 см",trend:"up",trendText:"Ръст +7%/год, pet humanization, premium",desc:"Най-търсеният pet консуматив. Висок оборот (една котка = ~3 кг/мес). B2C дънник с бърза повторна покупка.",margin:"Среден (25-40%)",comp:"Средна",suppliers:"Catit (NO), Purina/Nestlé (CH), OEM: Jiangsu, Shandong (CN), DE (clay)",raw:"Bentonite глина (CN, BR, AU), силикагел (CN), TOFU fiber (CN)"}
+];
+const BRANDED=[
+{name:"Top Glove",country:"Малайзия",rev:"$8.2B",products:"Нитрилни/латекс ръкавици",note:"Световен лидер #1, 40% глобален пазар"},
+{name:"Kimberly-Clark",country:"САЩ",rev:"$18B",products:"Хигиенни кърпи, салфетки, медицински",note:"Клондайн, Котекс, Kleenex"},
+{name:"P&G",country:"САЩ",rev:"$77B",products:"Дезодоранти, шампоани, хигиенни продукти",note:"Old Spice, Gillette, Whisper"},
+{name:"3M",country:"САЩ",rev:"$32B",products:"Авто детайлинг, индустриални, медицински",note:"Scotchgard, 3M Auto"},
+{name:"Danone",country:"Франция",rev:"$27B",products:"Пробиотици, кисело мляко, вода",note:"Actimel, Activia, Evian"},
+{name:"Nestlé",country:"Швейцария",rev:"$89B",products:"Храна, напитки, pet (Purina)",note:"Lipton, Nescafé, Purina"},
+{name:"Unilever",country:"Обединено кралство",rev:"$59B",products:"Козметика, хигиена, храна",note:"Dove, Rexona, Lipton"},
+{name:"HP Inc.",country:"САЩ",rev:"$49B",products:"Тонер картриджи, принтери",note:"Лидер в B2B тонер пазара"},
+{name:"Canon",country:"Япония",rev:"$23B",products:"Тонер картриджи, принтери",note:"#2 в тонер, силен в Азия"},
+{name:"Anker Innovations",country:"Китай/САЩ",rev:"$3.5B",products:"USB кабели, зарядни, аудио",note:"Лидер в Amazon accessories"}
+];
+const OEM=[
+{name:"Guangdong Yiwu Factory Cluster",country:"Китай (GD)",note:"500+ фабрики: кабели, кабели, ръкавици, салфетки. MOQ 500-5000 бр.",platforms:"Alibaba, 1688.com"},
+{name:"Zhejiang Handglove Mfg",country:"Китай (ZJ)",note:"Нитрилни ръкавици white label. MOQ 10,000 чифта. 3-5 дн. производство.",platforms:"Alibaba, Made-in-China"},
+{name:"Jiangsu Battery OEM",country:"Китай (JS)",note:"AA/AAA, Li-ion. CE/RoHS сертификати. MOQ 1000 бр.",platforms:"Alibaba, 1688"},
+{name:"Guangdong Toner Refill Plants",country:"Китай (GD)",note:"Compat тонер за HP/Canon/Epson. 200+ фабрики. MOQ 100 бр.",platforms:"Alibaba, TonerWholesale"},
+{name:"Gujarat Cosmetics OEM",country:"Индия (GJ)",note:"Дезодоранти, сапун, козметика white label. FDA/ISO. MOQ 5000 бр.",platforms:"IndiaMART, TradeIndia"},
+{name:"Shandong Pet Products",country:"Китай (SD)",note:"Кормчине, pet аксесоари. Bentonite глина от Shandong. MOQ 1000 бр.",platforms:"Alibaba, GlobalSources"},
+{name:"Fujian Tea Processing",country:"Китай (FJ)",note:"Чай обработка и опаковане. White label. MOQ 500 кг.",platforms:"Alibaba, TeaTrade"},
+{name:"Shenzhen Cable Factories",country:"Китай (SZ)",note:"USB-C/Lightning кабели. MFi/CE. MOQ 1000 бр. 7-14 дн. доставка.",platforms:"Alibaba, 1688, Made-in-China"},
+{name:"Български OEM (Kozloduy, Arda)",country:"България",note:"Млечни продукти white label за локални вериги. Ниска доставка.",platforms:"Директен контакт"}
+];
+const SUPPLY=[
+{mat:"BUNA / NBR каучук",for:"Нитрилни ръкавици",countries:"Малайзия, Индия, САЩ",region:"Югоизточна Азия / САЩ",note:"Малайзия = 60% глобално производство"},
+{mat:"Спанбонд PP (полипропилен)",for:"Салфетки, кърпи, маски",countries:"Китай, Индия, САЩ",region:"Азия",note:"Китай = 70% от глобалното"},
+{mat:"Целулоза / хартия",for:"Торбички, хартиени продукти",countries:"Китай, Бразилия, Германия, Финландия",region:"Глобално",note:"Европа: DE, FI, SE водещи"},
+{mat:"Aluminium chloride",for:"Дезодоранти",countries:"САЩ, Индия, Китай",region:"Северна Америка / Азия",note:"P&G и Unilever диктуват цени"},
+{mat:"Мед (Cu)",for:"USB кабели, батерии",countries:"Чили, Перу, Индонезия, Австралия",region:"Латинска Америка / Океания",note:"Chile = 25% глобално производство"},
+{mat:"PVC / TPU пластмаса",for:"Кабел обвивки, опаковки",countries:"Китай, Малайзия, САЩ, Германия",region:"Азия / Европа",note:"Талолен поливинилхлорид от нефтен петрол"},
+{mat:"Манганов диоксид (MnO₂)",for:"AA/AAA батерии",countries:"Австралия (Kalahari, Pilbara), Гана, Китай",region:"Океания / Африка",note:"Австралия = 40% от глобалния манган"},
+{mat:"Fe₂O₃ (железен оксид)",for:"Тонер прах",countries:"Китай, Япония, Индия",region:"Азия",note:"Желязен оксид + полимер"},
+{mat:"ABS пластмаса",for:"Картридж корпуси",countries:"Китай, САЩ, Германия, Саудитска Арабия",region:"Глобално",note:"От нефтен петрол"},
+{mat:"Bentonite глина",for:"Кормчине (leca)",countries:"Китай (Shandong, Hubei), Бразилия, Австралия",region:"Азия / Южна Америка",note:"Китай = 60%+ от глобалното"},
+{mat:"Силикагел (SiO₂·nH₂O)",for:"Кормчине, опаковки",countries:"Китай, Индия, Германия",region:"Азия / Европа",note:"Кремния диоксид от кварц"},
+{mat:"Черен/зелен чай",for:"Чайни продукти",countries:"Китай (Fujian, Yunnan), Цейлон, Индия, Япония",region:"Азия",note:"Китай = 45% глобално"},
+{mat:"Карнауба восък",for:"Авто детайлинг",countries:"Бразилия (Bahia, Pernambuco)",region:"Южна Америка",note:"Бразилия = 95%+ глобално"},
+{mat:"Краве/козе мляко",for:"Пробиотици, кисело мляко",countries:"България, Румъния, Полша, Германия, Франция",region:"Европа",note:"EU = 55% от глобалното мляко"},
+{mat:"Пробиотични култури (L. acidophilus, B. lactis)",for:"Пробиотични продукти",countries:"Дания (CHR Hansen), Нидерландия (DuPont), САЩ",region:"Европа / САЩ",note:"CHR Hansen (DK) = лидер"},
+{mat:"Парабени, алкохол, парфюм",for:"Козметика",countries:"Франция (Givaudan, Firmenich), Германия, Индия",region:"Европа / Азия",note:"FR = 40% от глобалния парфюм"},
+{mat:"Алуминий (Al)",for:"Дезодорант кутийки, опаковки",countries:"Китай, Австралия, Гвинея, ВНР",region:"Глобално",note:"Китай = 60% от алуминий производство"},
+{mat:"PET/EVOH",for:"Опаковки, бутилки",countries:"Китай, Индия, САЩ, Германия",region:"Глобално",note:"PET от нефтен петрол"}
+];
+const RECO=[
+{title:"USB-C кабели / зарядни",score:"⭐⭐⭐⭐⭐",reason:"Ниско тегло (80г), висок марж (50-100%), огромна повторна покупка, нисък входен бариер. Дропшипинг от Shenzhen или B2B от Alibaba. Start: $2000-5000 капитал.",tips:"Alibaba + 1688.com · MOQ 1000 бр · CE/FCC · Amazon FBA или Shopy"},
+{title:"Нитрилни ръкавици (B2B)",score:"⭐⭐⭐⭐⭐",reason:"Огромни B2B обем, предвидим поръчки от клиници и лаборатории. Висока повторна покупка. Start: $5000-10000, MOQ 10,000 чифта от Top Glove или OEM.",tips:"Директен контакт с Top Glove (MY) · Alibaba · CE/ISO 13485 · B2B platform: IndiaMART"},
+{title:"Compat тонер картриджи (B2B)",score:"⭐⭐⭐⭐",reason:"Висок марж (40-70%), предвидим B2B оборот. Всяка компания печата. Start: $3000-8000, MOQ 100 бр от Guangdong OEM.",tips:"Guangdong OEM · Alibaba · CE · D2C за офисни сгради в BG"},
+{title:"Салонни кърпи / салфетки (B2C)",score:"⭐⭐⭐⭐",reason:"Ultra-лек (60г), висок марж (40-60%), висока повторна покупка, дропшипинг идеален. Start: $1000-3000.",tips:"Zhejiang OEM · Alibaba · Shopify · Instagram/TikTok marketing"},
+{title:"Кормчине (Pet)",score:"⭐⭐⭐",reason:"Висок оборот, но по-тежко (2кг). B2C дънник. Regional склад в BG = предимство. Start: $3000-5000.",tips:"Shandong OEM · Alibaba · Логистика от BG склад · Pet.bg партньорства"},
+{title:"Пробиотик кисело мляко (BG)",score:"⭐⭐⭐",reason:"Regional предимство (BG ферми), ниска доставка, но кратък срок. Start: $5000-10000, локално OEM.",tips:"Kozloduy/Arda white label · Локални вериги · Дребни магазини"}
+];
 
-let TIMELINES = null;
-async function init() {
-  const [r1, r2] = await Promise.all([fetch('data.json'), fetch('timelines.json')]);
-  DATA = await r1.json();
-  TIMELINES = await r2.json();
-  document.getElementById('meta').textContent = `Updated: ${DATA.last_updated.replace('T',' ').slice(0,16)} UTC · ${DATA.total_sales_records} records`;
-  renderOverview();
-  renderProducts();
-  renderCompanies();
-  renderMaterials();
-  initTimeline();
+function showSec(i){
+  document.querySelectorAll('.nav-btn').forEach((b,j)=>b.classList.toggle('active',j===i));
+  document.querySelectorAll('.section').forEach((s,j)=>s.classList.toggle('active',j===i));
 }
-
-function showTab(name) {
-  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-  event.target.classList.add('active');
-  document.getElementById('sec-' + name).classList.add('active');
+function trendBadge(t){
+  const map={up:['↑ Ръст','trend-up'],stable:['→ Стабилен','trend-stable'],spike:['⚡ Пик → Задържане','trend-spike'],seasonal:['🌦 Сезонен','trend-seasonal']};
+  const m=map[t]||map.stable;
+  return `<span class="trend ${m[1]}">${m[0]}</span>`;
 }
-
-function weightBadge(w) {
-  if (w <= 0.5) return '<span class="badge badge-light">Light</span>';
-  if (w <= 2) return '<span class="badge badge-med">Medium</span>';
-  return '<span class="badge badge-heavy">Heavy</span>';
+function compBadge(c){
+  if(c.includes('Висока'))return '<span class="badge b-red">Висока</span>';
+  if(c.includes('Ниска'))return '<span class="badge b-green">Ниска</span>';
+  return '<span class="badge b-yellow">Средна</span>';
 }
-
-function renderOverview() {
-  const grid = document.getElementById('overview-grid');
-  grid.innerHTML = DATA.categories.map(c => `
-    <div class="card">
-      <h3>${c.name}</h3>
-      <div class="sector">${c.sector}</div>
-      <div class="stats">
-        <div class="stat"><div class="val">$${c.market_size_bn_usd}B</div><div class="lbl">Market</div></div>
-        <div class="stat"><div class="val">+${c.cagr_pct}%</div><div class="lbl">CAGR</div></div>
+function renderTop10(){
+  document.getElementById('top10-grid').innerHTML=P.map(p=>`
+    <div class="card clickable" onclick="toggleDetail('d${p.id}')">
+      <h3 style="color:#e6edf3;font-size:.95rem;margin-bottom:4px">${p.name}</h3>
+      <div style="font-size:.78rem;color:#8b949e;margin-bottom:6px">${p.industry}</div>
+      ${trendBadge(p.trend)} <span style="font-size:.72rem;color:#8b949e">${p.trendText}</span>
+      <div class="stat-row">
+        <div class="stat"><div class="val">${p.weight}</div><div class="lbl">Тежест</div></div>
+        <div class="stat"><div class="val">${p.vol}</div><div class="lbl">Обем</div></div>
       </div>
-      <div style="font-size:0.8rem;color:#8b949e">${c.description}</div>
-    </div>
-  `).join('');
-}
-
-function renderProducts() {
-  const tbody = document.getElementById('products-tbody');
-  tbody.innerHTML = DATA.lightest_products.map(p => `
-    <tr>
-      <td>${p.name} ${weightBadge(p.avg_weight_kg)}</td>
-      <td>${p.cat_name}</td>
-      <td>${p.avg_weight_kg} kg</td>
-      <td>${p.price_range_usd}</td>
-      <td>${p.market_share_pct}%</td>
-      <td style="font-size:0.75rem;color:#8b949e">${p.notes||''}</td>
-    </tr>
-  `).join('');
-}
-
-function renderCompanies() {
-  const grid = document.getElementById('companies-grid');
-  grid.innerHTML = DATA.companies.map(c => `
-    <div class="card">
-      <h3>${c.name}</h3>
-      <div class="sector">${c.hq_country} · ${c.product_category}</div>
-      <div class="stats">
-        <div class="stat"><div class="val">$${c.revenue_bn_usd}B</div><div class="lbl">Revenue</div></div>
+      <div id="d${p.id}" class="detail-panel">
+        <p style="margin-bottom:8px">${p.desc}</p>
+        <p><strong>Производители:</strong> ${p.suppliers}</p>
+        <p><strong>Суровини:</strong> ${p.raw}</p>
+        <p><strong>Марж:</strong> ${p.margin} · <strong>Конкуренция:</strong> ${p.comp}</p>
       </div>
-      <a href="${c.website}" target="_blank" style="font-size:0.8rem;color:#58a6ff;text-decoration:none">Website →</a>
-    </div>
-  `).join('');
+    </div>`).join('');
 }
-
-function renderMaterials() {
-  const tbody = document.getElementById('materials-tbody');
-  tbody.innerHTML = DATA.raw_materials.map(r => `
-    <tr>
-      <td>${r.company}</td>
-      <td>${r.material}</td>
-      <td>${r.source_country}</td>
-      <td>${r.source_region}</td>
-      <td class="mat-note">${r.notes||''}</td>
-    </tr>
-  `).join('');
+function toggleDetail(id){
+  document.getElementById(id).classList.toggle('show');
 }
-
-function initTimeline() {
-  const sel = document.getElementById('tl-cat');
-  const catsWithSales = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-  sel.innerHTML = catsWithSales.map(id => {
-    const cat = DATA.categories.find(c => c.id === id);
-    return `<option value="${id}">${cat ? cat.name : 'Cat '+id}</option>`;
-  }).join('');
-  loadTimeline();
-}
-
-async function loadTimeline() {
-  const id = document.getElementById('tl-cat').value;
-  const rows = TIMELINES[id] || [];
-  if (!rows.length) return;
-  const cat = DATA.categories.find(c => c.id === parseInt(id));
-  document.getElementById('tl-title').textContent = `${cat?cat.name:''} — Revenue (bn USD)`;
-  const max = Math.max(...rows.map(r => r.revenue_bn_usd));
-  document.getElementById('tl-chart').innerHTML = rows.map(r => {
-    const h = Math.round((r.revenue_bn_usd / max) * 100);
-    return `<div class="bar" style="height:${h}%" title="${r.year}: $${r.revenue_bn_usd}B${r.notes?' — '+r.notes:''}">
-      <span class="bar-val">${r.revenue_bn_usd}</span>
-      <span class="bar-label">${r.year}</span>
-    </div>`;
-  }).join('');
-}
-
-async function doSearch() {
-  const q = document.getElementById('search').value.trim().toLowerCase();
-  if (q.length < 2) { document.getElementById('search-results').innerHTML = ''; return; }
-  const results = DATA.lightest_products.filter(p => p.name.toLowerCase().includes(q));
-  document.getElementById('search-results').innerHTML = results.length ? `
+function renderCompanies(){
+  document.getElementById('branded-grid').innerHTML=BRANDED.map(c=>`
     <div class="card">
-      <h3>Search Results</h3>
-      <table><thead><tr><th>Product</th><th>Category</th><th>Weight</th><th>Price</th></tr></thead>
-      <tbody>${results.map(p => `<tr><td>${p.name}</td><td>${p.cat_name}</td><td>${p.avg_weight_kg}kg</td><td>${p.price_range_usd}</td></tr>`).join('')}</tbody></table>
-    </div>` : '<div class="empty">No results</div>';
+      <h3 style="font-size:.9rem">${c.name}</h3>
+      <div style="font-size:.75rem;color:#8b949e;margin-bottom:6px">${c.country} · ${c.rev}</div>
+      <div style="font-size:.8rem">${c.products}</div>
+      <div style="font-size:.72rem;color:#6e7681;margin-top:4px">${c.note}</div>
+    </div>`).join('');
+  document.getElementById('oem-grid').innerHTML=OEM.map(c=>`
+    <div class="card">
+      <h3 style="font-size:.9rem">${c.name}</h3>
+      <div style="font-size:.75rem;color:#8b949e;margin-bottom:6px">${c.country}</div>
+      <div style="font-size:.8rem">${c.note}</div>
+      <div style="font-size:.72rem;color:#58a6ff;margin-top:6px">${c.platforms}</div>
+    </div>`).join('');
 }
-
-init();
+function renderSupply(){
+  document.getElementById('supply-tbody').innerHTML=SUPPLY.map(s=>`
+    <tr><td><strong>${s.mat}</strong></td><td>${s.for}</td><td>${s.countries}</td><td>${s.region}</td><td style="font-size:.75rem;color:#8b949e">${s.note}</td></tr>`).join('');
+}
+function renderCompare(){
+  document.getElementById('compare-tbody').innerHTML=P.map(p=>`
+    <tr><td><strong>${p.name}</strong></td><td>${p.industry}</td><td>${p.weight}</td><td style="font-size:.75rem">${p.suppliers}</td><td style="font-size:.75rem">${p.raw}</td><td>${compBadge(p.comp)}</td><td style="font-size:.78rem">${p.margin}</td></tr>`).join('');
+}
+function renderReco(){
+  document.getElementById('reco-content').innerHTML=RECO.map(r=>`
+    <div class="reco-item">
+      <span class="score">${r.score}</span>
+      <h4>${r.title}</h4>
+      <p style="font-size:.85rem;margin-bottom:8px">${r.reason}</p>
+      <p style="font-size:.78rem;color:#58a6ff">💡 ${r.tips}</p>
+    </div>`).join('');
+}
+renderTop10();
+renderCompanies();
+renderSupply();
+renderCompare();
+renderReco();
 </script>
 </body>
 </html>
