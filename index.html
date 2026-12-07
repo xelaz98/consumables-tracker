@@ -225,7 +225,7 @@ function renderMaterials() {
 
 function initTimeline() {
   const sel = document.getElementById('tl-cat');
-  const catsWithSales = [1, 2, 3, 5, 9]; // categories with 10-year data
+  const catsWithSales = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
   sel.innerHTML = catsWithSales.map(id => {
     const cat = DATA.categories.find(c => c.id === id);
     return `<option value="${id}">${cat ? cat.name : 'Cat '+id}</option>`;
@@ -257,7 +257,7 @@ async function doSearch() {
     <div class="card">
       <h3>Search Results</h3>
       <table><thead><tr><th>Product</th><th>Category</th><th>Weight</th><th>Price</th></tr></thead>
-      <tbody>${results.map(p => `<tr><td>${p.name}</td><td>${p.cat}</td><td>${p.avg_weight_kg}kg</td><td>${p.price_range_usd}</td></tr>`).join('')}</tbody></table>
+      <tbody>${results.map(p => `<tr><td>${p.name}</td><td>${p.cat_name}</td><td>${p.avg_weight_kg}kg</td><td>${p.price_range_usd}</td></tr>`).join('')}</tbody></table>
     </div>` : '<div class="empty">No results</div>';
 }
 

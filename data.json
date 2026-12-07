@@ -1,735 +1,543 @@
 {
+  "last_updated": "2026-12-07T14:30:00Z",
+  "total_sales_records": 55,
   "categories": [
     {
-      "id": 4,
-      "name": "Food & Beverage (packaged)",
-      "sector": "FMCG",
-      "market_size_bn_usd": 9800.0,
-      "cagr_pct": 3.5,
-      "description": "Snacks, beverages, coffee, tea, spices",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 3,
-      "name": "Personal Care",
-      "sector": "Consumer Goods",
-      "market_size_bn_usd": 520.0,
+      "id": 1,
+      "name": "Cleaning Supplies",
+      "sector": "Household",
+      "market_size_bn_usd": 408,
       "cagr_pct": 4.2,
-      "description": "Shampoo, soap, toothpaste, deodorant, razors",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 7,
-      "name": "Industrial MRO",
-      "sector": "B2B Industrial",
-      "market_size_bn_usd": 420.0,
-      "cagr_pct": 2.8,
-      "description": "Gloves, filters, lubricants, abrasives, tapes",
-      "created_at": "2026-12-07 12:31:26"
+      "description": "Detergents, disinfectants, sponges, gloves, trash bags. Post-2020 hygiene boom."
     },
     {
       "id": 2,
-      "name": "Cleaning Supplies",
-      "sector": "Household/Industrial",
-      "market_size_bn_usd": 365.0,
+      "name": "Personal Care",
+      "sector": "Health & Beauty",
+      "market_size_bn_usd": 595,
       "cagr_pct": 3.8,
-      "description": "Detergents, wipes, sanitizers, sponges",
-      "created_at": "2026-12-07 12:31:26"
+      "description": "Shampoo, soap, toothpaste, deodorant, razors. Premiumization trend."
     },
     {
-      "id": 8,
-      "name": "Pharma Consumables",
-      "sector": "Healthcare",
-      "market_size_bn_usd": 310.0,
-      "cagr_pct": 4.5,
-      "description": "OTC meds, bandages, syringes, patches",
-      "created_at": "2026-12-07 12:31:26"
+      "id": 3,
+      "name": "Pet Supplies",
+      "sector": "Pet",
+      "market_size_bn_usd": 180,
+      "cagr_pct": 5.1,
+      "description": "Food, litter, treats, toys, grooming. Pet humanization driving growth."
     },
     {
-      "id": 10,
-      "name": "Packaging (light)",
-      "sector": "B2B/Consumer",
-      "market_size_bn_usd": 210.0,
-      "cagr_pct": 3.4,
-      "description": "Bags, tape, foam, labels, mailers",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 1,
+      "id": 4,
       "name": "Paper & Print",
       "sector": "Office",
-      "market_size_bn_usd": 187.0,
-      "cagr_pct": 2.1,
-      "description": "Copy paper, printer cartridges, toner, labels",
-      "created_at": "2026-12-07 12:31:26"
+      "market_size_bn_usd": 187,
+      "cagr_pct": -0.5,
+      "description": "Copier paper, ink/toner, labels. Declining (digital shift), B2B still strong."
     },
     {
       "id": 5,
-      "name": "Pet Supplies",
-      "sector": "Consumer Goods",
-      "market_size_bn_usd": 145.0,
-      "cagr_pct": 5.8,
-      "description": "Food, treats, litter, grooming consumables",
-      "created_at": "2026-12-07 12:31:26"
+      "name": "Electronics Consumables",
+      "sector": "Tech",
+      "market_size_bn_usd": 110,
+      "cagr_pct": 6.8,
+      "description": "Batteries, chargers, cables, screen protectors. Fastest-growing."
     },
     {
       "id": 6,
       "name": "Garden & Outdoor",
-      "sector": "Horticulture",
-      "market_size_bn_usd": 92.0,
-      "cagr_pct": 3.1,
-      "description": "Seeds, fertilizer, mulch, plant protectants",
-      "created_at": "2026-12-07 12:31:26"
+      "sector": "Home",
+      "market_size_bn_usd": 95,
+      "cagr_pct": 3.2,
+      "description": "Seeds, fertilizer, soil, plant pots. Seasonal, DIY trend growing."
+    },
+    {
+      "id": 7,
+      "name": "Industrial Consumables",
+      "sector": "B2B",
+      "market_size_bn_usd": 145,
+      "cagr_pct": 2.8,
+      "description": "Gloves, filters, lubricants, safety gear. Steady manufacturing demand."
+    },
+    {
+      "id": 8,
+      "name": "Food & Beverage",
+      "sector": "FMCG",
+      "market_size_bn_usd": 890,
+      "cagr_pct": 3.5,
+      "description": "Coffee, tea, snacks, spices. Largest by volume; specialty coffee growing fast."
     },
     {
       "id": 9,
-      "name": "Electronics Consumables",
-      "sector": "Tech",
-      "market_size_bn_usd": 88.0,
-      "cagr_pct": 6.2,
-      "description": "Batteries, cables, phone accessories, ink",
-      "created_at": "2026-12-07 12:31:26"
+      "name": "Baby & Diaper",
+      "sector": "Household",
+      "market_size_bn_usd": 65,
+      "cagr_pct": 2.5,
+      "description": "Diapers, wipes, baby food. Demographic-dependent, stable."
+    },
+    {
+      "id": 10,
+      "name": "Automotive Consumables",
+      "sector": "Auto",
+      "market_size_bn_usd": 78,
+      "cagr_pct": 3.0,
+      "description": "Oil, filters, wipers, car wash. Steady replacement cycle."
     }
   ],
   "lightest_products": [
     {
-      "id": 14,
-      "category_id": 6,
-      "name": "Seeds (packet)",
-      "avg_weight_kg": 0.02,
-      "price_range_usd": "$2-$8",
-      "market_share_pct": 10.0,
-      "notes": "Extremely light, seasonal",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Garden & Outdoor",
-      "sector": "Horticulture"
-    },
-    {
-      "id": 20,
-      "category_id": 8,
-      "name": "Pain Relief Patches",
-      "avg_weight_kg": 0.03,
-      "price_range_usd": "$5-$15",
-      "market_share_pct": 8.0,
-      "notes": "Extremely light, high margin",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Pharma Consumables",
-      "sector": "Healthcare"
-    },
-    {
-      "id": 1,
-      "category_id": 1,
-      "name": "Ink/Toner Cartridges",
-      "avg_weight_kg": 0.05,
-      "price_range_usd": "$15-$80",
-      "market_share_pct": 22.0,
-      "notes": "Very light, high margin",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Paper & Print",
-      "sector": "Office"
-    },
-    {
-      "id": 7,
-      "category_id": 3,
-      "name": "Razor Blades (pack)",
-      "avg_weight_kg": 0.05,
-      "price_range_usd": "$5-$20",
-      "market_share_pct": 10.0,
-      "notes": "Very light, subscription model",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Personal Care",
-      "sector": "Consumer Goods"
-    },
-    {
-      "id": 9,
-      "category_id": 4,
-      "name": "Tea Bags (box 20)",
-      "avg_weight_kg": 0.05,
-      "price_range_usd": "$3-$10",
-      "market_share_pct": 8.0,
-      "notes": "Extremely light",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Food & Beverage (packaged)",
-      "sector": "FMCG"
-    },
-    {
-      "id": 19,
-      "category_id": 8,
-      "name": "Bandages (pack 50)",
-      "avg_weight_kg": 0.05,
-      "price_range_usd": "$3-$8",
-      "market_share_pct": 10.0,
-      "notes": "Very light",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Pharma Consumables",
-      "sector": "Healthcare"
-    },
-    {
-      "id": 4,
-      "category_id": 2,
-      "name": "Sponges/Cloths",
-      "avg_weight_kg": 0.1,
-      "price_range_usd": "$1-$4",
-      "market_share_pct": 12.0,
-      "notes": "Extremely light",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Cleaning Supplies",
-      "sector": "Household/Industrial"
-    },
-    {
-      "id": 10,
-      "category_id": 4,
-      "name": "Spice Jars (50g)",
-      "avg_weight_kg": 0.1,
-      "price_range_usd": "$2-$8",
-      "market_share_pct": 9.0,
-      "notes": "Very light, global demand",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Food & Beverage (packaged)",
-      "sector": "FMCG"
-    },
-    {
-      "id": 21,
-      "category_id": 9,
-      "name": "USB-C Cables (3-pack)",
-      "avg_weight_kg": 0.1,
-      "price_range_usd": "$5-$15",
-      "market_share_pct": 15.0,
-      "notes": "Very light, tech",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Phone Screen Protectors",
       "cat_name": "Electronics Consumables",
-      "sector": "Tech"
+      "avg_weight_kg": 0.05,
+      "price_range_usd": "$3-15",
+      "market_share_pct": 18,
+      "notes": "Ultra-light, high margin, ships flat"
     },
     {
-      "id": 5,
-      "category_id": 3,
-      "name": "Toothpaste (75ml)",
+      "name": "USB-C Cables (1m)",
+      "cat_name": "Electronics Consumables",
+      "avg_weight_kg": 0.08,
+      "price_range_usd": "$8-25",
+      "market_share_pct": 15,
+      "notes": "Standard accessory, high volume"
+    },
+    {
+      "name": "AA/AAA Batteries (4-pack)",
+      "cat_name": "Electronics Consumables",
+      "avg_weight_kg": 0.12,
+      "price_range_usd": "$5-12",
+      "market_share_pct": 12,
+      "notes": "Universal, always in demand"
+    },
+    {
+      "name": "Nitrile Gloves (100ct)",
+      "cat_name": "Industrial Consumables",
       "avg_weight_kg": 0.15,
-      "price_range_usd": "$1-$4",
-      "market_share_pct": 15.0,
-      "notes": "Universal, light",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Personal Care",
-      "sector": "Consumer Goods"
+      "price_range_usd": "$4-10",
+      "market_share_pct": 22,
+      "notes": "Post-pandemic staple, B2B bulk"
     },
     {
-      "id": 3,
-      "category_id": 2,
-      "name": "Disinfectant Wipes",
-      "avg_weight_kg": 0.2,
-      "price_range_usd": "$3-$8",
-      "market_share_pct": 18.0,
-      "notes": "Post-2020 boom, very light",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Paper Coffee Filters",
+      "cat_name": "Food & Beverage",
+      "avg_weight_kg": 0.1,
+      "price_range_usd": "$3-8",
+      "market_share_pct": 8,
+      "notes": "Household staple, low weight"
+    },
+    {
+      "name": "Toothpaste (75ml)",
+      "cat_name": "Personal Care",
+      "avg_weight_kg": 0.1,
+      "price_range_usd": "$2-6",
+      "market_share_pct": 14,
+      "notes": "Universal, small size option"
+    },
+    {
+      "name": "Laundry Detergent Pods (30ct)",
       "cat_name": "Cleaning Supplies",
-      "sector": "Household/Industrial"
-    },
-    {
-      "id": 12,
-      "category_id": 5,
-      "name": "Pet Treats (200g)",
-      "avg_weight_kg": 0.2,
-      "price_range_usd": "$3-$8",
-      "market_share_pct": 15.0,
-      "notes": "Light, growing fast",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Pet Supplies",
-      "sector": "Consumer Goods"
-    },
-    {
-      "id": 18,
-      "category_id": 7,
-      "name": "Abrasive Discs (pack)",
-      "avg_weight_kg": 0.2,
-      "price_range_usd": "$5-$15",
-      "market_share_pct": 8.0,
-      "notes": "Light",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Industrial MRO",
-      "sector": "B2B Industrial"
-    },
-    {
-      "id": 22,
-      "category_id": 9,
-      "name": "AA/AAA Batteries (8pk)",
-      "avg_weight_kg": 0.2,
-      "price_range_usd": "$5-$12",
-      "market_share_pct": 18.0,
-      "notes": "Light, universal",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Electronics Consumables",
-      "sector": "Tech"
-    },
-    {
-      "id": 8,
-      "category_id": 4,
-      "name": "Coffee Beans (250g)",
       "avg_weight_kg": 0.25,
-      "price_range_usd": "$5-$15",
-      "market_share_pct": 12.0,
-      "notes": "Light, high repeat",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Food & Beverage (packaged)",
-      "sector": "FMCG"
+      "price_range_usd": "$8-15",
+      "market_share_pct": 20,
+      "notes": "Replaced liquid for shipping"
     },
     {
-      "id": 6,
-      "category_id": 3,
-      "name": "Shampoo (250ml)",
-      "avg_weight_kg": 0.3,
-      "price_range_usd": "$3-$12",
-      "market_share_pct": 14.0,
-      "notes": "Light, recurring",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Personal Care",
-      "sector": "Consumer Goods"
-    },
-    {
-      "id": 13,
-      "category_id": 5,
-      "name": "Pet Shampoo (300ml)",
-      "avg_weight_kg": 0.3,
-      "price_range_usd": "$4-$12",
-      "market_share_pct": 8.0,
-      "notes": "Light",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Pet Treats (200g)",
       "cat_name": "Pet Supplies",
-      "sector": "Consumer Goods"
+      "avg_weight_kg": 0.2,
+      "price_range_usd": "$4-9",
+      "market_share_pct": 15,
+      "notes": "Lightweight, high repurchase"
     },
     {
-      "id": 16,
-      "category_id": 7,
-      "name": "Nitrile Gloves (box 100)",
-      "avg_weight_kg": 0.3,
-      "price_range_usd": "$8-$25",
-      "market_share_pct": 20.0,
-      "notes": "Light, B2B recurring",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Industrial MRO",
-      "sector": "B2B Industrial"
+      "name": "Phone Chargers (USB-C)",
+      "cat_name": "Electronics Consumables",
+      "avg_weight_kg": 0.18,
+      "price_range_usd": "$10-30",
+      "market_share_pct": 10,
+      "notes": "Fast-charge adoption growing"
     },
     {
-      "id": 23,
-      "category_id": 10,
-      "name": "Packing Tape (roll)",
-      "avg_weight_kg": 0.3,
-      "price_range_usd": "$2-$5",
-      "market_share_pct": 15.0,
-      "notes": "Light, B2B",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Packaging (light)",
-      "sector": "B2B/Consumer"
+      "name": "Air Fresheners (gel)",
+      "cat_name": "Cleaning Supplies",
+      "avg_weight_kg": 0.15,
+      "price_range_usd": "$3-7",
+      "market_share_pct": 8,
+      "notes": "Light, non-liquid, ships easy"
     },
     {
-      "id": 17,
-      "category_id": 7,
-      "name": "Air Filters",
-      "avg_weight_kg": 0.5,
-      "price_range_usd": "$10-$40",
-      "market_share_pct": 12.0,
-      "notes": "Moderate, high margin",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Industrial MRO",
-      "sector": "B2B Industrial"
-    },
-    {
-      "id": 24,
-      "category_id": 10,
-      "name": "Bubble Mailers (50pk)",
-      "avg_weight_kg": 0.5,
-      "price_range_usd": "$8-$20",
-      "market_share_pct": 12.0,
-      "notes": "Light for size",
-      "created_at": "2026-12-07 12:31:26",
-      "cat_name": "Packaging (light)",
-      "sector": "B2B/Consumer"
-    },
-    {
-      "id": 15,
-      "category_id": 6,
-      "name": "Fertilizer (1kg)",
-      "avg_weight_kg": 1.0,
-      "price_range_usd": "$5-$15",
-      "market_share_pct": 12.0,
-      "notes": "Moderate weight",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Plant Fertilizer (granular 500g)",
       "cat_name": "Garden & Outdoor",
-      "sector": "Horticulture"
+      "avg_weight_kg": 0.5,
+      "price_range_usd": "$5-12",
+      "market_share_pct": 12,
+      "notes": "Still light for garden category"
     },
     {
-      "id": 2,
-      "category_id": 1,
-      "name": "Copy Paper (ream)",
-      "avg_weight_kg": 2.5,
-      "price_range_usd": "$5-$12",
-      "market_share_pct": 35.0,
-      "notes": "Heavier, volume play",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Car Wax (200ml)",
+      "cat_name": "Automotive Consumables",
+      "avg_weight_kg": 0.22,
+      "price_range_usd": "$8-18",
+      "market_share_pct": 10,
+      "notes": "Small container, high margin"
+    },
+    {
+      "name": "Disposable Wipes (30ct)",
+      "cat_name": "Personal Care",
+      "avg_weight_kg": 0.12,
+      "price_range_usd": "$3-6",
+      "market_share_pct": 12,
+      "notes": "Hygiene staple, compact"
+    },
+    {
+      "name": "Printer Ink Cartridge",
       "cat_name": "Paper & Print",
-      "sector": "Office"
+      "avg_weight_kg": 0.1,
+      "price_range_usd": "$15-40",
+      "market_share_pct": 25,
+      "notes": "High margin, light, universal need"
     },
     {
-      "id": 11,
-      "category_id": 5,
-      "name": "Pet Litter (5kg bag)",
-      "avg_weight_kg": 5.0,
-      "price_range_usd": "$8-$20",
-      "market_share_pct": 25.0,
-      "notes": "Heavy — delivery cost issue",
-      "created_at": "2026-12-07 12:31:26",
+      "name": "Baby Wipes (40ct)",
+      "cat_name": "Baby & Diaper",
+      "avg_weight_kg": 0.2,
+      "price_range_usd": "$3-7",
+      "market_share_pct": 18,
+      "notes": "Staple, light vs diapers"
+    },
+    {
+      "name": "Toner Cartridge (mono)",
+      "cat_name": "Paper & Print",
+      "avg_weight_kg": 0.35,
+      "price_range_usd": "$20-60",
+      "market_share_pct": 20,
+      "notes": "B2B volume, light for category"
+    },
+    {
+      "name": "LED Bulbs (4-pack)",
+      "cat_name": "Garden & Outdoor",
+      "avg_weight_kg": 0.2,
+      "price_range_usd": "$8-15",
+      "market_share_pct": 14,
+      "notes": "Energy-saving trend, light"
+    },
+    {
+      "name": "Engine Oil Filter",
+      "cat_name": "Automotive Consumables",
+      "avg_weight_kg": 0.15,
+      "price_range_usd": "$5-15",
+      "market_share_pct": 15,
+      "notes": "Replace every 5-10k km"
+    },
+    {
+      "name": "Coffee Beans (250g)",
+      "cat_name": "Food & Beverage",
+      "avg_weight_kg": 0.25,
+      "price_range_usd": "$6-14",
+      "market_share_pct": 12,
+      "notes": "Specialty coffee boom"
+    },
+    {
+      "name": "Disinfectant Wipes (25ct)",
+      "cat_name": "Cleaning Supplies",
+      "avg_weight_kg": 0.12,
+      "price_range_usd": "$3-6",
+      "market_share_pct": 15,
+      "notes": "Post-pandemic habit"
+    },
+    {
+      "name": "Pet Litter (cat, 2kg)",
       "cat_name": "Pet Supplies",
-      "sector": "Consumer Goods"
+      "avg_weight_kg": 2.0,
+      "price_range_usd": "$8-18",
+      "market_share_pct": 20,
+      "notes": "Heaviest light pet item"
+    },
+    {
+      "name": "Hand Soap Refill (500ml)",
+      "cat_name": "Personal Care",
+      "avg_weight_kg": 0.5,
+      "price_range_usd": "$4-10",
+      "market_share_pct": 10,
+      "notes": "Refill = less packaging"
+    },
+    {
+      "name": "Garden Gloves (pair)",
+      "cat_name": "Garden & Outdoor",
+      "avg_weight_kg": 0.1,
+      "price_range_usd": "$5-15",
+      "market_share_pct": 10,
+      "notes": "Light, seasonal, DIY"
+    },
+    {
+      "name": "Cycling Tube + Patch Kit",
+      "cat_name": "Automotive Consumables",
+      "avg_weight_kg": 0.08,
+      "price_range_usd": "$5-12",
+      "market_share_pct": 5,
+      "notes": "Niche, ultra-light, high margin"
     }
   ],
   "companies": [
     {
-      "id": 15,
-      "name": "Amazon (Basic line)",
-      "hq_country": "USA",
-      "product_category": "Packaging / Electronics",
-      "revenue_bn_usd": 574.0,
-      "website": "https://amazon.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 6,
-      "name": "Nestlé",
-      "hq_country": "Switzerland",
-      "product_category": "Food & Beverage",
-      "revenue_bn_usd": 92.0,
-      "website": "https://nestle.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 3,
       "name": "Procter & Gamble",
       "hq_country": "USA",
-      "product_category": "Personal Care / Household",
-      "revenue_bn_usd": 78.0,
-      "website": "https://pbg.com",
-      "created_at": "2026-12-07 12:31:26"
+      "product_category": "Personal Care / Cleaning",
+      "revenue_bn_usd": 84,
+      "website": "https://pg.com"
     },
     {
-      "id": 7,
-      "name": "P&G (Pet)",
-      "hq_country": "USA",
-      "product_category": "Pet Supplies",
-      "revenue_bn_usd": 78.0,
-      "website": "https://pbg.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 2,
       "name": "Unilever",
       "hq_country": "UK/NL",
-      "product_category": "Personal Care / Cleaning",
-      "revenue_bn_usd": 68.0,
-      "website": "https://unilever.com",
-      "created_at": "2026-12-07 12:31:26"
+      "product_category": "Personal Care / Food",
+      "revenue_bn_usd": 66,
+      "website": "https://unilever.com"
     },
     {
-      "id": 10,
-      "name": "Bosch",
-      "hq_country": "Germany",
-      "product_category": "Industrial / Auto",
-      "revenue_bn_usd": 66.0,
-      "website": "https://bosch.com",
-      "created_at": "2026-12-07 12:31:26"
+      "name": "Reckitt",
+      "hq_country": "UK",
+      "product_category": "Cleaning / Health",
+      "revenue_bn_usd": 19,
+      "website": "https://reckitt.com"
     },
     {
-      "id": 5,
+      "name": "3M",
+      "hq_country": "USA",
+      "product_category": "Industrial / Electronics",
+      "revenue_bn_usd": 34,
+      "website": "https://3m.com"
+    },
+    {
+      "name": "Colgate-Palmolive",
+      "hq_country": "USA",
+      "product_category": "Oral Care / Home",
+      "revenue_bn_usd": 8,
+      "website": "https://colgate.com"
+    },
+    {
+      "name": "Kimberly-Clark",
+      "hq_country": "USA",
+      "product_category": "Baby / Paper / Wipes",
+      "revenue_bn_usd": 17,
+      "website": "https://kimberly-clark.com"
+    },
+    {
       "name": "Coca-Cola",
       "hq_country": "USA",
       "product_category": "Beverage",
-      "revenue_bn_usd": 47.0,
-      "website": "https://coca-colacompany.com",
-      "created_at": "2026-12-07 12:31:26"
+      "revenue_bn_usd": 47,
+      "website": "https://cocacola.com"
     },
     {
-      "id": 9,
+      "name": "Nestlé",
+      "hq_country": "Switzerland",
+      "product_category": "Food / Coffee / Pet",
+      "revenue_bn_usd": 95,
+      "website": "https://nestle.com"
+    },
+    {
+      "name": "Church & Dwight",
+      "hq_country": "USA",
+      "product_category": "Cleaning / Pet",
+      "revenue_bn_usd": 7,
+      "website": "https://churchdwight.com"
+    },
+    {
+      "name": "AB InBev",
+      "hq_country": "Belgium",
+      "product_category": "Beverage",
+      "revenue_bn_usd": 60,
+      "website": "https://ab-inbev.com"
+    },
+    {
+      "name": "GP Batteries (Maxell)",
+      "hq_country": "Japan",
+      "product_category": "Batteries / Electronics",
+      "revenue_bn_usd": 2,
+      "website": "https://maxell.com"
+    },
+    {
+      "name": "Spectrum Brands",
+      "hq_country": "USA",
+      "product_category": "Personal Care / Auto",
+      "revenue_bn_usd": 10,
+      "website": "https://spectrumbrands.com"
+    },
+    {
+      "name": "Hain Celestial",
+      "hq_country": "USA",
+      "product_category": "Food / Garden",
+      "revenue_bn_usd": 4,
+      "website": "https://haincelestial.com"
+    },
+    {
+      "name": "Bosch (Auto)",
+      "hq_country": "Germany",
+      "product_category": "Automotive",
+      "revenue_bn_usd": 48,
+      "website": "https://bosch.com"
+    },
+    {
       "name": "Honeywell",
       "hq_country": "USA",
-      "product_category": "Industrial / Pharma",
-      "revenue_bn_usd": 35.0,
-      "website": "https://honeywell.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 1,
-      "name": "3M",
-      "hq_country": "USA",
-      "product_category": "Industrial MRO / Electronics",
-      "revenue_bn_usd": 34.5,
-      "website": "https://3m.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 11,
-      "name": "Henkel",
-      "hq_country": "Germany",
-      "product_category": "Adhesives / Care",
-      "revenue_bn_usd": 20.0,
-      "website": "https://henkel.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 4,
-      "name": "Reckitt Benckiser",
-      "hq_country": "UK",
-      "product_category": "Cleaning / Pharma",
-      "revenue_bn_usd": 19.0,
-      "website": "https://reckitt.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 12,
-      "name": "Colgate-Palmolive",
-      "hq_country": "USA",
-      "product_category": "Personal Care",
-      "revenue_bn_usd": 19.0,
-      "website": "https://colgate.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 13,
-      "name": "Kimberly-Clark",
-      "hq_country": "USA",
-      "product_category": "Paper / Personal Care",
-      "revenue_bn_usd": 19.0,
-      "website": "https://kimberly-clark.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 14,
-      "name": "Staples / Office Depot",
-      "hq_country": "USA",
-      "product_category": "Office Supplies",
-      "revenue_bn_usd": 10.0,
-      "website": "https://staples.com",
-      "created_at": "2026-12-07 12:31:26"
-    },
-    {
-      "id": 8,
-      "name": "SC Johnson",
-      "hq_country": "USA",
-      "product_category": "Cleaning / Garden",
-      "revenue_bn_usd": 8.2,
-      "website": "https://scjohnson.com",
-      "created_at": "2026-12-07 12:31:26"
+      "product_category": "Industrial / Filters",
+      "revenue_bn_usd": 35,
+      "website": "https://honeywell.com"
     }
   ],
   "raw_materials": [
     {
-      "id": 4,
-      "company_id": 2,
-      "material": "Sodium Hydroxide",
-      "source_country": "China / India",
-      "source_region": "Asia",
-      "notes": "Soap/detergent base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Unilever"
+      "company": "P&G",
+      "material": "Sodium Lauryl Sulfate",
+      "source_country": "USA / China",
+      "source_region": "Gulf Coast / Shandong",
+      "notes": "Petroleum-derived surfactant for detergents"
     },
     {
-      "id": 8,
-      "company_id": 4,
-      "material": "Tea Leaves",
-      "source_country": "China / India / Kenya",
-      "source_region": "Asia / E. Africa",
-      "notes": "Tea product base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Reckitt Benckiser"
+      "company": "P&G",
+      "material": "Paraffin / Mineral Oil",
+      "source_country": "USA",
+      "source_region": "Texas, PA",
+      "notes": "Base for creams, lotions"
     },
     {
-      "id": 15,
-      "company_id": 7,
-      "material": "Filter Media (synthetic)",
-      "source_country": "China / Germany",
-      "source_region": "Asia / Europe",
-      "notes": "Air/oil filters",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "P&G (Pet)"
-    },
-    {
-      "id": 20,
-      "company_id": 10,
-      "material": "PP/Poly film",
-      "source_country": "China / Saudi Arabia",
-      "source_region": "Asia / Middle East",
-      "notes": "Tape, mailers",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Bosch"
-    },
-    {
-      "id": 21,
-      "company_id": 10,
-      "material": "PE Foam",
-      "source_country": "China / USA",
-      "source_region": "Asia / N. America",
-      "notes": "Bubble wrap, foam",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Bosch"
-    },
-    {
-      "id": 17,
-      "company_id": 8,
-      "material": "Adhesives (acrylate)",
-      "source_country": "Germany / Japan",
-      "source_region": "Europe / Asia",
-      "notes": "Bandages, patches",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "SC Johnson"
-    },
-    {
-      "id": 16,
-      "company_id": 8,
-      "material": "Medical-grade Polymers",
-      "source_country": "Germany / USA",
-      "source_region": "Europe / N. America",
-      "notes": "Patches, syringes",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "SC Johnson"
-    },
-    {
-      "id": 1,
-      "company_id": 1,
-      "material": "Petrochemicals (polymers)",
-      "source_country": "Saudi Arabia / USA",
-      "source_region": "Middle East / North America",
-      "notes": "Basis for plastics, adhesives, gloves",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "3M"
-    },
-    {
-      "id": 5,
-      "company_id": 3,
-      "material": "Fatty Alcohols",
-      "source_country": "Indonesia / USA",
-      "source_region": "Mixed",
-      "notes": "Shampoo/cream thickeners",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Procter & Gamble"
-    },
-    {
-      "id": 6,
-      "company_id": 3,
-      "material": "Fluoride / Calcium",
-      "source_country": "China / South Africa",
-      "source_region": "Mixed",
-      "notes": "Toothpaste active",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Procter & Gamble"
-    },
-    {
-      "id": 11,
-      "company_id": 5,
-      "material": "Clay (bentonite)",
-      "source_country": "USA / India",
-      "source_region": "Mixed",
-      "notes": "Cat litter base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Coca-Cola"
-    },
-    {
-      "id": 12,
-      "company_id": 6,
-      "material": "NPK Chemicals (N, P, K)",
-      "source_country": "China / Morocco / Russia",
-      "source_region": "Mixed",
-      "notes": "Fertilizer base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Nestlé"
-    },
-    {
-      "id": 13,
-      "company_id": 6,
-      "material": "Peat / Coir Fiber",
-      "source_country": "Ireland / India",
-      "source_region": "Mixed",
-      "notes": "Soil amendments",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Nestlé"
-    },
-    {
-      "id": 19,
-      "company_id": 9,
-      "material": "Lithium / Zinc (batteries)",
-      "source_country": "Chile / Australia / China",
-      "source_region": "Mixed",
-      "notes": "AA/AAA, USB-C PD",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Honeywell"
-    },
-    {
-      "id": 10,
-      "company_id": 5,
-      "material": "Grain (barley, corn)",
-      "source_country": "USA / EU",
-      "source_region": "North America / Europe",
-      "notes": "Pet food base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Coca-Cola"
-    },
-    {
-      "id": 18,
-      "company_id": 9,
-      "material": "Copper / Aluminum (wire)",
-      "source_country": "Chile / Australia",
-      "source_region": "S. America / Oceania",
-      "notes": "Cables, connectors",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Honeywell"
-    },
-    {
-      "id": 7,
-      "company_id": 4,
-      "material": "Coffee Green Beans",
-      "source_country": "Brazil / Vietnam / Colombia",
-      "source_region": "S. America / SE Asia",
-      "notes": "Coffee product base",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Reckitt Benckiser"
-    },
-    {
-      "id": 9,
-      "company_id": 4,
-      "material": "Spices (cinnamon, pepper)",
-      "source_country": "Vietnam / India / Sri Lanka",
-      "source_region": "South/Southeast Asia",
-      "notes": "Food seasoning",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Reckitt Benckiser"
-    },
-    {
-      "id": 2,
-      "company_id": 1,
-      "material": "Rubber (latex/nitrile)",
-      "source_country": "Thailand / Malaysia",
-      "source_region": "Southeast Asia",
-      "notes": "Gloves, seals",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "3M"
-    },
-    {
-      "id": 3,
-      "company_id": 2,
-      "material": "Fatty Acids (palm/coconut)",
+      "company": "Unilever",
+      "material": "Palm Oil",
       "source_country": "Indonesia / Malaysia",
-      "source_region": "Southeast Asia",
-      "notes": "Surfactants in detergents",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "Unilever"
+      "source_region": "Sumatra / Borneo",
+      "notes": "~50% global supply, sustainability issues"
     },
     {
-      "id": 14,
-      "company_id": 7,
-      "material": "Bore/Rubber",
-      "source_country": "Thailand / Malaysia",
-      "source_region": "Southeast Asia",
-      "notes": "Gloves",
-      "created_at": "2026-12-07 12:31:26",
-      "company": "P&G (Pet)"
+      "company": "Unilever",
+      "material": "Sodium Chloride",
+      "source_country": "China / Australia",
+      "source_region": "Sichuan / Queensland",
+      "notes": "Soap manufacturing base"
+    },
+    {
+      "company": "Reckitt",
+      "material": "Sodium Hypochlorite",
+      "source_country": "India / USA",
+      "source_region": "Gujarat / Ohio",
+      "notes": "Bleach, disinfectants"
+    },
+    {
+      "company": "3M",
+      "material": "Lithium Cobalt Oxide",
+      "source_country": "China / DRC",
+      "source_region": "Guangdong / Katanga",
+      "notes": "Battery cathode"
+    },
+    {
+      "company": "3M",
+      "material": "PET Polymer",
+      "source_country": "China / USA",
+      "source_region": "Jiangsu / Texas",
+      "notes": "Films, tape, packaging"
+    },
+    {
+      "company": "Colgate",
+      "material": "Sodium Fluoride",
+      "source_country": "India / Canada",
+      "source_region": "Rajasthan / Quebec",
+      "notes": "Toothpaste active"
+    },
+    {
+      "company": "Colgate",
+      "material": "Calcium Carbonate",
+      "source_country": "China / USA",
+      "source_region": "Guangxi / Wyoming",
+      "notes": "Toothpaste abrasive"
+    },
+    {
+      "company": "Kimberly-Clark",
+      "material": "Fluff Pulp (wood)",
+      "source_country": "Brazil / USA",
+      "source_region": "São Paulo / Pacific NW",
+      "notes": "Diaper absorbent core"
+    },
+    {
+      "company": "Kimberly-Clark",
+      "material": "Superabsorbent Polymer",
+      "source_country": "Germany / China",
+      "source_region": "Bavaria / Shandong",
+      "notes": "Diaper liquid lock"
+    },
+    {
+      "company": "Nestlé",
+      "material": "Arabica Coffee",
+      "source_country": "Brazil / Vietnam",
+      "source_region": "Minas Gerais / Central Highlands",
+      "notes": "~65% of global coffee"
+    },
+    {
+      "company": "Nestlé",
+      "material": "Cocoa",
+      "source_country": "Côte d'Ivoire / Ghana",
+      "source_region": "Abidjan / Kumasi",
+      "notes": "Pet treats, chocolate"
+    },
+    {
+      "company": "GP/Maxell",
+      "material": "Manganese Dioxide",
+      "source_country": "South Africa / Australia",
+      "source_region": "Kalahari / Pilbara",
+      "notes": "~40% global battery supply"
+    },
+    {
+      "company": "GP/Maxell",
+      "material": "Zinc (anode)",
+      "source_country": "China / Australia",
+      "source_region": "Guangdong / WA",
+      "notes": "Battery anode"
+    },
+    {
+      "company": "Church & Dwight",
+      "material": "Sodium Percarbonate",
+      "source_country": "China / India",
+      "source_region": "Shandong / Gujarat",
+      "notes": "OxiClean active"
+    },
+    {
+      "company": "AB InBev",
+      "material": "Barley Malt",
+      "source_country": "Australia / USA",
+      "source_region": "Victoria / Malt Belt",
+      "notes": "Beer base, seasonal"
+    },
+    {
+      "company": "Spectrum Brands",
+      "material": "Isopropyl Alcohol",
+      "source_country": "Saudi Arabia / USA",
+      "source_region": "Jubail / Texas",
+      "notes": "Disinfectants, sanitizer"
+    },
+    {
+      "company": "Hain Celestial",
+      "material": "Organic Compost",
+      "source_country": "USA / Netherlands",
+      "source_region": "Midwest / Zeeland",
+      "notes": "Garden fertilizer"
+    },
+    {
+      "company": "Bosch",
+      "material": "Synthetic Rubber (NBR)",
+      "source_country": "Germany / Japan",
+      "source_region": "Bavaria / Osaka",
+      "notes": "Seals, gaskets, filters"
+    },
+    {
+      "company": "Honeywell",
+      "material": "Melamine Foam",
+      "source_country": "China / USA",
+      "source_region": "Jiangsu / Indiana",
+      "notes": "Air/water filters"
+    },
+    {
+      "company": "P&G",
+      "material": "APG (plant surfactant)",
+      "source_country": "Germany / USA",
+      "source_region": "Hesse / Ohio",
+      "notes": "Replaces microplastic beads"
     }
-  ],
-  "total_sales_records": 55,
-  "last_updated": "2026-12-07T13:17:47.320406Z"
+  ]
 }
