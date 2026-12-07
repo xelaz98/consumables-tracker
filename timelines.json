@@ -1,0 +1,562 @@
+{
+  "1": [
+    {
+      "id": 1,
+      "year": 2016,
+      "category_id": 1,
+      "units_sold_bn": 28.5,
+      "revenue_bn_usd": 142.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 2,
+      "year": 2017,
+      "category_id": 1,
+      "units_sold_bn": 28.2,
+      "revenue_bn_usd": 145.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 3,
+      "year": 2018,
+      "category_id": 1,
+      "units_sold_bn": 27.8,
+      "revenue_bn_usd": 148.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 4,
+      "year": 2019,
+      "category_id": 1,
+      "units_sold_bn": 27.1,
+      "revenue_bn_usd": 151.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 5,
+      "year": 2020,
+      "category_id": 1,
+      "units_sold_bn": 25.5,
+      "revenue_bn_usd": 138.0,
+      "region": "Global",
+      "notes": "WFH shift",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 6,
+      "year": 2021,
+      "category_id": 1,
+      "units_sold_bn": 26.8,
+      "revenue_bn_usd": 155.0,
+      "region": "Global",
+      "notes": "rebound",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 7,
+      "year": 2022,
+      "category_id": 1,
+      "units_sold_bn": 26.5,
+      "revenue_bn_usd": 162.0,
+      "region": "Global",
+      "notes": "inflation",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 8,
+      "year": 2023,
+      "category_id": 1,
+      "units_sold_bn": 26.9,
+      "revenue_bn_usd": 168.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 9,
+      "year": 2024,
+      "category_id": 1,
+      "units_sold_bn": 27.2,
+      "revenue_bn_usd": 174.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 10,
+      "year": 2025,
+      "category_id": 1,
+      "units_sold_bn": 27.5,
+      "revenue_bn_usd": 180.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 11,
+      "year": 2026,
+      "category_id": 1,
+      "units_sold_bn": 27.8,
+      "revenue_bn_usd": 187.0,
+      "region": "Global",
+      "notes": "est",
+      "created_at": "2026-12-07 12:31:26"
+    }
+  ],
+  "2": [
+    {
+      "id": 12,
+      "year": 2016,
+      "category_id": 2,
+      "units_sold_bn": 85.0,
+      "revenue_bn_usd": 245.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 13,
+      "year": 2017,
+      "category_id": 2,
+      "units_sold_bn": 87.5,
+      "revenue_bn_usd": 255.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 14,
+      "year": 2018,
+      "category_id": 2,
+      "units_sold_bn": 90.0,
+      "revenue_bn_usd": 268.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 15,
+      "year": 2019,
+      "category_id": 2,
+      "units_sold_bn": 93.0,
+      "revenue_bn_usd": 282.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 16,
+      "year": 2020,
+      "category_id": 2,
+      "units_sold_bn": 118.0,
+      "revenue_bn_usd": 320.0,
+      "region": "Global",
+      "notes": "pandemic spike",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 17,
+      "year": 2021,
+      "category_id": 2,
+      "units_sold_bn": 112.0,
+      "revenue_bn_usd": 340.0,
+      "region": "Global",
+      "notes": "post-peak",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 18,
+      "year": 2022,
+      "category_id": 2,
+      "units_sold_bn": 108.0,
+      "revenue_bn_usd": 355.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 19,
+      "year": 2023,
+      "category_id": 2,
+      "units_sold_bn": 110.0,
+      "revenue_bn_usd": 365.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 20,
+      "year": 2024,
+      "category_id": 2,
+      "units_sold_bn": 112.5,
+      "revenue_bn_usd": 378.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 21,
+      "year": 2025,
+      "category_id": 2,
+      "units_sold_bn": 115.0,
+      "revenue_bn_usd": 392.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 22,
+      "year": 2026,
+      "category_id": 2,
+      "units_sold_bn": 117.5,
+      "revenue_bn_usd": 408.0,
+      "region": "Global",
+      "notes": "est",
+      "created_at": "2026-12-07 12:31:26"
+    }
+  ],
+  "3": [
+    {
+      "id": 23,
+      "year": 2016,
+      "category_id": 3,
+      "units_sold_bn": 120.0,
+      "revenue_bn_usd": 410.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 24,
+      "year": 2017,
+      "category_id": 3,
+      "units_sold_bn": 122.0,
+      "revenue_bn_usd": 425.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 25,
+      "year": 2018,
+      "category_id": 3,
+      "units_sold_bn": 125.0,
+      "revenue_bn_usd": 442.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 26,
+      "year": 2019,
+      "category_id": 3,
+      "units_sold_bn": 128.0,
+      "revenue_bn_usd": 460.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 27,
+      "year": 2020,
+      "category_id": 3,
+      "units_sold_bn": 126.0,
+      "revenue_bn_usd": 455.0,
+      "region": "Global",
+      "notes": "dip",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 28,
+      "year": 2021,
+      "category_id": 3,
+      "units_sold_bn": 132.0,
+      "revenue_bn_usd": 490.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 29,
+      "year": 2022,
+      "category_id": 3,
+      "units_sold_bn": 135.0,
+      "revenue_bn_usd": 510.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 30,
+      "year": 2023,
+      "category_id": 3,
+      "units_sold_bn": 138.0,
+      "revenue_bn_usd": 520.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 31,
+      "year": 2024,
+      "category_id": 3,
+      "units_sold_bn": 141.0,
+      "revenue_bn_usd": 545.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 32,
+      "year": 2025,
+      "category_id": 3,
+      "units_sold_bn": 144.0,
+      "revenue_bn_usd": 570.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 33,
+      "year": 2026,
+      "category_id": 3,
+      "units_sold_bn": 147.0,
+      "revenue_bn_usd": 595.0,
+      "region": "Global",
+      "notes": "est",
+      "created_at": "2026-12-07 12:31:26"
+    }
+  ],
+  "5": [
+    {
+      "id": 34,
+      "year": 2016,
+      "category_id": 5,
+      "units_sold_bn": 12.0,
+      "revenue_bn_usd": 98.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 35,
+      "year": 2017,
+      "category_id": 5,
+      "units_sold_bn": 12.5,
+      "revenue_bn_usd": 104.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 36,
+      "year": 2018,
+      "category_id": 5,
+      "units_sold_bn": 13.0,
+      "revenue_bn_usd": 112.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 37,
+      "year": 2019,
+      "category_id": 5,
+      "units_sold_bn": 13.8,
+      "revenue_bn_usd": 120.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 38,
+      "year": 2020,
+      "category_id": 5,
+      "units_sold_bn": 14.5,
+      "revenue_bn_usd": 130.0,
+      "region": "Global",
+      "notes": "pandemic pets",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 39,
+      "year": 2021,
+      "category_id": 5,
+      "units_sold_bn": 15.2,
+      "revenue_bn_usd": 138.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 40,
+      "year": 2022,
+      "category_id": 5,
+      "units_sold_bn": 15.8,
+      "revenue_bn_usd": 145.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 41,
+      "year": 2023,
+      "category_id": 5,
+      "units_sold_bn": 16.5,
+      "revenue_bn_usd": 152.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 42,
+      "year": 2024,
+      "category_id": 5,
+      "units_sold_bn": 17.2,
+      "revenue_bn_usd": 160.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 43,
+      "year": 2025,
+      "category_id": 5,
+      "units_sold_bn": 17.9,
+      "revenue_bn_usd": 170.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 44,
+      "year": 2026,
+      "category_id": 5,
+      "units_sold_bn": 18.5,
+      "revenue_bn_usd": 180.0,
+      "region": "Global",
+      "notes": "est",
+      "created_at": "2026-12-07 12:31:26"
+    }
+  ],
+  "9": [
+    {
+      "id": 45,
+      "year": 2016,
+      "category_id": 9,
+      "units_sold_bn": 8.0,
+      "revenue_bn_usd": 55.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 46,
+      "year": 2017,
+      "category_id": 9,
+      "units_sold_bn": 8.5,
+      "revenue_bn_usd": 60.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 47,
+      "year": 2018,
+      "category_id": 9,
+      "units_sold_bn": 9.0,
+      "revenue_bn_usd": 65.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 48,
+      "year": 2019,
+      "category_id": 9,
+      "units_sold_bn": 9.5,
+      "revenue_bn_usd": 70.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 49,
+      "year": 2020,
+      "category_id": 9,
+      "units_sold_bn": 10.2,
+      "revenue_bn_usd": 78.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 50,
+      "year": 2021,
+      "category_id": 9,
+      "units_sold_bn": 11.0,
+      "revenue_bn_usd": 85.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 51,
+      "year": 2022,
+      "category_id": 9,
+      "units_sold_bn": 11.5,
+      "revenue_bn_usd": 90.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 52,
+      "year": 2023,
+      "category_id": 9,
+      "units_sold_bn": 12.0,
+      "revenue_bn_usd": 95.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 53,
+      "year": 2024,
+      "category_id": 9,
+      "units_sold_bn": 12.5,
+      "revenue_bn_usd": 100.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 54,
+      "year": 2025,
+      "category_id": 9,
+      "units_sold_bn": 13.0,
+      "revenue_bn_usd": 105.0,
+      "region": "Global",
+      "notes": "",
+      "created_at": "2026-12-07 12:31:26"
+    },
+    {
+      "id": 55,
+      "year": 2026,
+      "category_id": 9,
+      "units_sold_bn": 13.5,
+      "revenue_bn_usd": 110.0,
+      "region": "Global",
+      "notes": "est",
+      "created_at": "2026-12-07 12:31:26"
+    }
+  ]
+}

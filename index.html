@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consumables Tracker</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  min-height: 100vh;
+}
+.container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 0; border-bottom: 1px solid #21262d; margin-bottom: 24px;
+}
+header h1 { font-size: 1.4rem; color: #58a6ff; }
+header .meta { font-size: 0.8rem; color: #8b949e; }
+.search-box {
+  padding: 10px 16px; background: #161b22; border: 1px solid #30363d;
+  border-radius: 8px; color: #c9d1d9; width: 280px; font-size: 0.9rem;
+}
+.search-box:focus { outline: none; border-color: #58a6ff; }
+.tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+.tab {
+  padding: 8px 18px; background: #161b22; border: 1px solid #30363d;
+  border-radius: 20px; cursor: pointer; font-size: 0.85rem; transition: all 0.2s;
+}
+.tab:hover { border-color: #58a6ff; }
+.tab.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+.section { display: none; }
+.section.active { display: block; }
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: repeat(auto-fill, minmax(450px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.card {
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+  padding: 18px; transition: border-color 0.2s;
+}
+.card:hover { border-color: #30363d; }
+.card h3 { color: #58a6ff; font-size: 1rem; margin-bottom: 8px; }
+.card .sector { font-size: 0.75rem; color: #8b949e; margin-bottom: 10px; }
+.card .stats { display: flex; gap: 16px; margin: 10px 0; }
+.stat { text-align: center; }
+.stat .val { font-size: 1.3rem; font-weight: 700; color: #e6edf3; }
+.stat .lbl { font-size: 0.7rem; color: #8b949e; }
+.badge {
+  display: inline-block; padding: 2px 8px; border-radius: 10px;
+  font-size: 0.7rem; font-weight: 600;
+}
+.badge-light { background: #1a4d2e; color: #3fb950; }
+.badge-med { background: #4d3a1a; color: #d29922; }
+.badge-heavy { background: #4d1a1a; color: #f85149; }
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+th { text-align: left; padding: 8px 12px; color: #8b949e; border-bottom: 1px solid #21262d; font-weight: 600; }
+td { padding: 8px 12px; border-bottom: 1px solid #21262d; }
+tr:hover td { background: #1c2128; }
+.chart-container { background: #161b22; border: 1px solid #21262d; border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+.chart-container h3 { margin-bottom: 12px; color: #e6edf3; }
+.bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; padding-top: 10px; }
+.bar {
+  flex: 1; background: #1f6feb; border-radius: 3px 3px 0 0; min-width: 20px;
+  position: relative; transition: height 0.3s;
+}
+.bar:hover { background: #58a6ff; }
+.bar .bar-label {
+  position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%);
+  font-size: 0.65rem; color: #8b949e;
+}
+.bar .bar-val {
+  position: absolute; top: -18px; left: 50%; transform: translateX(-50%);
+  font-size: 0.65rem; color: #c9d1d9;
+}
+.mat-region { font-size: 0.8rem; color: #8b949e; }
+.mat-note { font-size: 0.75rem; color: #6e7681; margin-top: 4px; }
+.empty { text-align: center; padding: 40px; color: #8b949e; }
+@media (max-width: 768px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .search-box { width: 100%; }
+  header { flex-direction: column; gap: 12px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📦 Consumables Tracker</h1>
+    <div>
+      <input type="text" class="search-box" id="search" placeholder="Search products..." oninput="doSearch()">
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="tabs">
+    <div class="tab active" onclick="showTab('overview')">Overview</div>
+    <div class="tab" onclick="showTab('products')">Light Products</div>
+    <div class="tab" onclick="showTab('companies')">Companies</div>
+    <div class="tab" onclick="showTab('materials')">Raw Materials</div>
+    <div class="tab" onclick="showTab('timeline')">10-Year Timeline</div>
+  </div>
+
+  <div class="section active" id="sec-overview">
+    <div class="grid grid-2" id="overview-grid"></div>
+  </div>
+
+  <div class="section" id="sec-products">
+    <div class="card" style="margin-bottom:16px">
+      <h3>🪶 Lightest Products (Best for Delivery)</h3>
+      <table><thead><tr><th>Product</th><th>Category</th><th>Weight</th><th>Price</th><th>Share</th><th>Notes</th></tr></thead>
+      <tbody id="products-tbody"></tbody></table>
+    </div>
+    <div id="search-results"></div>
+  </div>
+
+  <div class="section" id="sec-companies">
+    <div class="grid grid-3" id="companies-grid"></div>
+  </div>
+
+  <div class="section" id="sec-materials">
+    <div class="card">
+      <h3>🌍 Raw Material Sources</h3>
+      <table><thead><tr><th>Company</th><th>Material</th><th>Source Country</th><th>Region</th><th>Notes</th></tr></thead>
+      <tbody id="materials-tbody"></tbody></table>
+    </div>
+  </div>
+
+  <div class="section" id="sec-timeline">
+    <div class="card" style="margin-bottom:16px">
+      <select id="tl-cat" onchange="loadTimeline()" style="padding:8px 12px;background:#0d1117;color:#c9d1d9;border:1px solid #30363d;border-radius:6px;font-size:0.9rem;"></select>
+    </div>
+    <div class="chart-container">
+      <h3 id="tl-title">Revenue (bn USD)</h3>
+      <div class="bar-chart" id="tl-chart"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+
+let TIMELINES = null;
+async function init() {
+  const [r1, r2] = await Promise.all([fetch('data.json'), fetch('timelines.json')]);
+  DATA = await r1.json();
+  TIMELINES = await r2.json();
+  document.getElementById('meta').textContent = `Updated: ${DATA.last_updated.replace('T',' ').slice(0,16)} UTC · ${DATA.total_sales_records} records`;
+  renderOverview();
+  renderProducts();
+  renderCompanies();
+  renderMaterials();
+  initTimeline();
+}
+
+function showTab(name) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('sec-' + name).classList.add('active');
+}
+
+function weightBadge(w) {
+  if (w <= 0.5) return '<span class="badge badge-light">Light</span>';
+  if (w <= 2) return '<span class="badge badge-med">Medium</span>';
+  return '<span class="badge badge-heavy">Heavy</span>';
+}
+
+function renderOverview() {
+  const grid = document.getElementById('overview-grid');
+  grid.innerHTML = DATA.categories.map(c => `
+    <div class="card">
+      <h3>${c.name}</h3>
+      <div class="sector">${c.sector}</div>
+      <div class="stats">
+        <div class="stat"><div class="val">$${c.market_size_bn_usd}B</div><div class="lbl">Market</div></div>
+        <div class="stat"><div class="val">+${c.cagr_pct}%</div><div class="lbl">CAGR</div></div>
+      </div>
+      <div style="font-size:0.8rem;color:#8b949e">${c.description}</div>
+    </div>
+  `).join('');
+}
+
+function renderProducts() {
+  const tbody = document.getElementById('products-tbody');
+  tbody.innerHTML = DATA.lightest_products.map(p => `
+    <tr>
+      <td>${p.name} ${weightBadge(p.avg_weight_kg)}</td>
+      <td>${p.cat_name}</td>
+      <td>${p.avg_weight_kg} kg</td>
+      <td>${p.price_range_usd}</td>
+      <td>${p.market_share_pct}%</td>
+      <td style="font-size:0.75rem;color:#8b949e">${p.notes||''}</td>
+    </tr>
+  `).join('');
+}
+
+function renderCompanies() {
+  const grid = document.getElementById('companies-grid');
+  grid.innerHTML = DATA.companies.map(c => `
+    <div class="card">
+      <h3>${c.name}</h3>
+      <div class="sector">${c.hq_country} · ${c.product_category}</div>
+      <div class="stats">
+        <div class="stat"><div class="val">$${c.revenue_bn_usd}B</div><div class="lbl">Revenue</div></div>
+      </div>
+      <a href="${c.website}" target="_blank" style="font-size:0.8rem;color:#58a6ff;text-decoration:none">Website →</a>
+    </div>
+  `).join('');
+}
+
+function renderMaterials() {
+  const tbody = document.getElementById('materials-tbody');
+  tbody.innerHTML = DATA.raw_materials.map(r => `
+    <tr>
+      <td>${r.company}</td>
+      <td>${r.material}</td>
+      <td>${r.source_country}</td>
+      <td>${r.source_region}</td>
+      <td class="mat-note">${r.notes||''}</td>
+    </tr>
+  `).join('');
+}
+
+function initTimeline() {
+  const sel = document.getElementById('tl-cat');
+  const catsWithSales = [1, 2, 3, 5, 9]; // categories with 10-year data
+  sel.innerHTML = catsWithSales.map(id => {
+    const cat = DATA.categories.find(c => c.id === id);
+    return `<option value="${id}">${cat ? cat.name : 'Cat '+id}</option>`;
+  }).join('');
+  loadTimeline();
+}
+
+async function loadTimeline() {
+  const id = document.getElementById('tl-cat').value;
+  const rows = TIMELINES[id] || [];
+  if (!rows.length) return;
+  const cat = DATA.categories.find(c => c.id === parseInt(id));
+  document.getElementById('tl-title').textContent = `${cat?cat.name:''} — Revenue (bn USD)`;
+  const max = Math.max(...rows.map(r => r.revenue_bn_usd));
+  document.getElementById('tl-chart').innerHTML = rows.map(r => {
+    const h = Math.round((r.revenue_bn_usd / max) * 100);
+    return `<div class="bar" style="height:${h}%" title="${r.year}: $${r.revenue_bn_usd}B${r.notes?' — '+r.notes:''}">
+      <span class="bar-val">${r.revenue_bn_usd}</span>
+      <span class="bar-label">${r.year}</span>
+    </div>`;
+  }).join('');
+}
+
+async function doSearch() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  if (q.length < 2) { document.getElementById('search-results').innerHTML = ''; return; }
+  const results = DATA.lightest_products.filter(p => p.name.toLowerCase().includes(q));
+  document.getElementById('search-results').innerHTML = results.length ? `
+    <div class="card">
+      <h3>Search Results</h3>
+      <table><thead><tr><th>Product</th><th>Category</th><th>Weight</th><th>Price</th></tr></thead>
+      <tbody>${results.map(p => `<tr><td>${p.name}</td><td>${p.cat}</td><td>${p.avg_weight_kg}kg</td><td>${p.price_range_usd}</td></tr>`).join('')}</tbody></table>
+    </div>` : '<div class="empty">No results</div>';
+}
+
+init();
+</script>
+</body>
+</html>
